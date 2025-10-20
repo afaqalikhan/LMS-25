@@ -35,6 +35,4 @@
     "globals": "^16.4.0"
   }
 }
-git add .
-git commit -m "Move vite to dependencies for Vercel build"
-git push
+
